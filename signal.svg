@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" fill="none" aria-hidden="true">
+<defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#86d7c4" opacity=".34"/></pattern></defs>
+<path fill="url(#dots)" d="M0 0H640V300H0Z"/>
+<g stroke="#75cfbf" opacity=".27"><circle cx="374" cy="139" r="192"/><circle cx="374" cy="139" r="140"/><circle cx="374" cy="139" r="85"/><path d="M374 0V300M150 139H640"/></g>
+<path d="M0 255Q188 232 250 205T374 139T540 71L640 69" stroke="#b2f5d2" stroke-width="4" stroke-dasharray="8 8"/>
+<g fill="#11383c" stroke="#b2f5d2" stroke-width="4"><circle cx="250" cy="205" r="8"/><circle cx="540" cy="71" r="8"/></g>
+<g stroke="#ffca86" stroke-width="2"><circle class="wave" cx="374" cy="139" r="44"/><circle class="wave late" cx="374" cy="139" r="44"/></g>
+<circle cx="374" cy="139" r="34" fill="#ffcc91"/>
+<g stroke="#10383a" stroke-width="4" stroke-linecap="round"><rect x="359" y="118" width="30" height="34" rx="7"/><path d="M359 137H389M374 120V137M365 152L361 158M383 152L387 158M367 145h1m12 0h1"/></g>
+</svg>

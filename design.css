@@ -1,0 +1,49 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+body{font-family:Inter,system-ui,sans-serif;min-height:100vh}
+html:not([data-theme=dark]) body{background:radial-gradient(ellipse at 12% 15%,#dcece4,transparent 54%),#faf7f0}
+body .cover{width:min(1090px,94vw);max-width:none;box-shadow:0 30px 85px #093e3919;border-radius:30px;grid-template-columns:1.23fr 1fr}
+body .cover #loginPanel{padding:32px;box-sizing:border-box}
+#loginPanel h2{font-size:32px;letter-spacing:-1.3px;margin:32px 0 10px}
+#loginPanel p.lead{margin:0 0 28px;font-size:14px}
+#loginPanel button.primary{width:100%;border-radius:14px}
+#loginPanel .line{gap:8px}
+.vista{isolation:isolate;position:relative;overflow:hidden;min-height:296px;background:#ffc894;border-radius:26px;display:flex;align-items:flex-start}
+.vista.login{align-self:stretch;min-height:570px;border-radius:0}
+.vista .scenery{position:absolute;bottom:-2px;width:68%;right:0;mask-image:linear-gradient(90deg,transparent,#111 35%);z-index:-1}
+.vista .scenery svg{width:100%;display:block}
+.vista.login .scenery{width:106%;mask-image:none}
+.vista .copy{padding:44px;max-width:60%;color:#113c39}
+.vista.login .copy{max-width:100%;padding:52px 9%}
+.vista .copy span{font-size:11px;font-weight:750;letter-spacing:2px}
+.copy i{width:18px;height:3px;background:currentColor}
+.vista .copy h1{font:750 clamp(36px,4.3vw,62px)/1.04 system-ui;letter-spacing:-.06em;margin:20px 0 12px;color:inherit}
+.vista.login h1{max-width:14ch;text-wrap:balance}
+.vista .copy p{color:inherit}
+[data-theme=dark] .vista{background:#242544}
+[data-theme=dark] .vista .copy{color:#fff1db}
+[data-theme=dark] .scenery{filter:hue-rotate(192deg) saturate(.72) brightness(.7);mask-image:linear-gradient(90deg,transparent,#000 45%)}
+[data-theme=dark] .login .scenery{mask-image:linear-gradient(transparent,#000 24%)}
+.shortcuts button:not(.sample){padding:24px;text-align:left;border:1px solid #849e923d;background:#fff8;border-radius:18px}
+[data-theme=dark] .shortcuts button:not(.sample){background:#193336}
+.shortcuts strong{font-size:22px;letter-spacing:-.7px}
+.shortcuts span{color:#cf7143;margin:0 6px}
+.shortcuts small{display:block;margin-top:9px}
+.shortcuts .sample{margin-top:16px;text-decoration:underline;text-underline-offset:4px}
+body .railpage .querybox{margin: -40px 22px 30px;box-shadow:0 14px 36px #102f3812}
+button{transition:background-color .2s,box-shadow .2s,transform .2s}
+button.primary:hover{transform:translateY(-2px);box-shadow:0 7px 16px #0d594428}
+button:active{transform:scale(.97)}
+button:focus-visible,input:focus-visible{outline:3px solid #d98243;outline-offset:3px}
+.express{animation:arrive 1.6s cubic-bezier(.21,.72,.23,1) both}
+.drift{animation:drift 4s ease-out both}
+.cars button[aria-pressed=true]{transform:translateY(-4px)}
+@keyframes arrive{from{transform:translate(-730px,277px)}to{transform:translate(32px,277px)}}
+@keyframes drift{to{transform:translateX(-70px)}}
+@media(max-width:850px){body .cover{display:block;max-width:530px;margin:18px auto}.vista.login,.vista{min-height:0;height:auto;display:flex;flex-direction:column}.vista .copy,.vista.login .copy{padding:24px 25px 0;max-width:none}.vista .copy h1{font-size:36px;margin:10px 0}.vista .scenery,.vista.login .scenery{position:relative;width:100%;margin-top:-14%;order:2;mask-image:linear-gradient(transparent,#000 38%)}.vista .copy p{font-size:13px}.vista.login h1{max-width:20ch}body .cover #loginPanel{padding:20px 10px}body .railpage .querybox{margin:12px 0 20px}.vista:not(.login) .scenery{max-height:245px;overflow:hidden;display:flex;align-items:center}.vista .scenery svg{flex:none}#loginPanel h2{margin-top:14px}}
+@media(prefers-reduced-motion:reduce){*,*::after,*::before{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.shortcuts>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
+.vista .copy span{display:flex;align-items:center;gap:9px}
+[hidden]{display:none!important}
+@media(min-width:851px){body .cover{display:grid} .vista.login .scenery{mask-image:linear-gradient(transparent,#000 26%)}}
+@media(prefers-reduced-motion:reduce){.cars{scroll-behavior:auto!important}}
